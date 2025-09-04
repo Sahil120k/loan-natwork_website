@@ -1,0 +1,59 @@
+Core Platform Features
+1. Smart Loan Application System
+Quick Discovery Assessment: Real-time loan eligibility checking with instant results
+
+Multi-step Application Process: Streamlined form flow for comprehensive loan applications
+
+Resume Draft Functionality: Save and continue applications at any point
+
+Lead Management: Create, track, and manage multiple loan applications
+
+2. Loan Eligibility & Assessment
+Income-based Calculations: Automated eligibility based on monthly income, bonuses, and other earnings
+
+Property-based Assessment: Loan amount calculations based on property value and type
+
+FOIR Analysis: Fixed Obligation to Income Ratio calculations (75% shown)
+
+LTV Assessment: Loan to Value ratio analysis (90% shown)
+
+Co-applicant Integration: Boost eligibility by adding financial or non-financial co-applicants
+
+3. Bank Comparison & Matching
+Multi-bank Offers: Compare loans from 10+ major Indian banks simultaneously
+
+Personalized Rates: Bank-specific interest rates (7.35% - 7.70% range shown)
+
+Best Offer Identification: Automatic tagging of best rates, terms, and TAT
+
+Real-time Rate Display: Current interest rates for 30-year home loans
+
+4. Financial Calculators
+EMI Calculator: Automatic EMI computation (₹3,14,647 example shown)
+
+Loan Potential Calculator: Maximum borrowing capacity assessment
+
+Interest Rate Comparison: Side-by-side rate analysis across banks
+
+Tenure Optimization: Best term recommendations (18Y - 30Y options)
+
+Document & Data Management
+5. LN Loan Locker
+Secure Document Storage: Upload and store all loan-related documents
+
+Progress Tracking: "0/15 Documents Uploaded" status monitoring
+
+Document Access: Easy retrieval of stored files
+
+KYC Management: Organized personal and financial document handling
+
+6. Application Tracking
+Status Monitoring: Track application progress ("Quick Discovery Done" status)
+
+Lead Dashboard: Overview of all applications with current status
+
+Timeline Tracking: Application creation dates and progress milestones
+
+Search Functionality: Find specific applications by name or criteria
+
+Business Intelligence Features

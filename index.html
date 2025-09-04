@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOAN NETWORK - Your Smarter Loan Platform</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Landing Page -->
+  <div id="landingPage" class="landing-page">
+    <!-- Header -->
+    <header class="landing-header">
+      <div class="landing-header-content">
+        <div class="logo-section">
+          <img src="./attached_assets/01_1756898698736.png" alt="Loan Network" class="company-logo">
+          <div class="loan-network">
+            <i class="fas fa-network-wired"></i>
+            <span>LOAN NETWORK</span>
+          </div>
+        </div>
+
+        <nav class="landing-nav">
+          <div class="nav-dropdown">
+            <a href="#" class="nav-link dropdown-trigger">
+              <span>Loans</span>
+              <i class="fas fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="dropdown-section">
+                <div class="dropdown-item">
+                  <h4>Home Loans</h4>
+                  <p>Purchase | Construction | Balance Transfer | Top Up</p>
+                </div>
+                <div class="dropdown-item">
+                  <h4>Loan Against Property</h4>
+                  <p>Residential | Commercial</p>
+                </div>
+                <div class="dropdown-item">
+                  <h4>Personal Loan</h4>
+                  <p>Fast digital Loans</p>
+                </div>
+                <div class="dropdown-item">
+                  <h4>Optimize Your Loan</h4>
+                  <p>Market Insights | Savings</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#" class="nav-link">Insurance</a>
+          <a href="#" class="nav-link">Channel Partners</a>
+          <a href="#" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn-outline" id="loginBtn">Login</button>
+          <button class="btn-primary" id="signupBtn">Sign Up</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>WE OFFER SMART LOANS & INSURANCE</h1>
+          <div class="hero-buttons">
+            <button class="btn-primary-large apply-now-btn" data-product="home-loan">Apply now</button>
+            <button class="btn-outline-large">Explore products</button>
+          </div>
+          <div class="hero-features">
+            <div class="feature-item">
+              <i class="fas fa-shield-alt"></i>
+              <span>Zero fees. Full transparency</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-robot"></i>
+              <span>AI powered</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid">
+          <div class="product-card">
+            <img src="https://via.placeholder.com/300x200/f0f9ff/2563eb?text=Home+Loan" alt="Home Loan" class="product-image">
+            <div class="product-content">
+              <h3>Home Loan</h3>
+              <p>Pick your home loan smartly. Compare top offers in minutes.</p>
+              <div class="product-features">
+                <span class="feature-tag">Secured</span>
+                <span class="feature-tag">Up to 30y</span>
+                <span class="feature-tag">Zero fees</span>
+              </div>
+              <div class="product-actions">
+                <a href="#" class="link-primary">Learn more →</a>
+                <button class="btn-primary apply-now-btn" data-product="home-loan">Apply</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img src="https://via.placeholder.com/300x200/f0fdf4/10b981?text=LAP" alt="LAP" class="product-image">
+            <div class="product-content">
+              <h3>LAP</h3>
+              <p>Get a loan against your property – clear terms, right lender, fast disbursal.</p>
+              <div class="product-features">
+                <span class="feature-tag">Secured</span>
+                <span class="feature-tag">Flexible structures</span>
+              </div>
+              <div class="product-actions">
+                <a href="#" class="link-primary">Learn more →</a>
+                <button class="btn-primary apply-now-btn" data-product="lap">Apply</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img src="https://via.placeholder.com/300x200/fef3f2/ef4444?text=Personal+Loan" alt="Personal Loan" class="product-image">
+            <div class="product-content">
+              <h3>Personal Loan</h3>
+              <p>Instant digital loans for your goals. Quick process, faster disbursal.</p>
+              <div class="product-features">
+                <span class="feature-tag">Unsecured</span>
+                <span class="feature-tag">1-5y</span>
+              </div>
+              <div class="product-actions">
+                <a href="#" class="link-primary">Learn more →</a>
+                <button class="btn-primary apply-now-btn" data-product="personal-loan">Apply</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img src="https://via.placeholder.com/300x200/f3f4f6/6b7280?text=Insurance" alt="Insurance" class="product-image">
+            <div class="product-content">
+              <h3>Insurance</h3>
+              <p>Secure your EMIs, protect your home, care for your family.</p>
+              <div class="product-features">
+                <span class="feature-tag">Optional add-on</span>
+              </div>
+              <div class="product-actions">
+                <a href="#" class="link-primary">Learn more →</a>
+                <button class="btn-primary apply-now-btn" data-product="insurance">Apply</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bank Partners Section -->
+    <section class="partners-section">
+      <div class="container">
+        <div class="partners-grid">
+          <div class="bank-logo"><img src="https://via.placeholder.com/120x60/1e40af/ffffff?text=AXIS" alt="Axis Bank"></div>
+          <div class="bank-logo"><img src="https://via.placeholder.com/120x60/0066cc/ffffff?text=CITI" alt="Citi Bank"></div>
+          <div class="bank-logo"><img src="https://via.placeholder.com/120x60/004080/ffffff?text=ICICI" alt="ICICI Bank"></div>
+          <div class="bank-logo"><img src="https://via.placeholder.com/120x60/0066cc/ffffff?text=SBI" alt="SBI"></div>
+          <div class="bank-logo"><img src="https://via.placeholder.com/120x60/dc2626/ffffff?text=KOTAK" alt="Kotak Bank"></div>
+          <div class="bank-logo"><img src="https://via.placeholder.com/120x60/ea580c/ffffff?text=HDFC" alt="HDFC Bank"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section class="insights-section">
+      <div class="container">
+        <div class="insights-content">
+          <div class="insights-text">
+            <h2>Lower your home loans with <span class="text-primary">insights</span></h2>
+            <p>Plan smarter. Pay less. Close faster.</p>
+            <button class="btn-primary-large">Open Loan Optimizer</button>
+            <p class="rate-info">Repo 5.50% (06 Aug pause) | Best rate 7.35%</p>
+          </div>
+          <div class="insights-tools">
+            <div class="tool-item">
+              <h4>Know your EMI</h4>
+              <p>Estimate your monthly EMI in seconds</p>
+              <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="tool-item">
+              <h4>Save by switching</h4>
+              <p>Check savings from a balance transfer</p>
+              <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="tool-item">
+              <h4>Close faster</h4>
+              <p>Plan prepayments to finish sooner</p>
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LN AI Section -->
+    <section class="ai-section">
+      <div class="container">
+        <div class="ai-content">
+          <div class="ai-circle">
+            <h2>Introducing LN AI</h2>
+            <p>A new way to see offers: intelligent, personalized, and always there when you need it.</p>
+            <button class="btn-primary">Explore LN AI</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>TOOLS & RESOURCES</h4>
+            <ul>
+              <li><a href="#">EMI Calculator</a></li>
+              <li><a href="#">Balance Transfer Calculator</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>COMPLIANCE & POLICIES</h4>
+            <ul>
+              <li><a href="#">Terms & Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Grievance Redressal Process</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">Disclaimers</a></li>
+              <li><a href="#">Sitemap</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>CONTACT & REGISTERED INFO</h4>
+            <p>📧 support@loannetwork.app</p>
+            <p>📞 +917788247472</p>
+            <p>Grievance/Nodal Officer: Rahul Mundra<br>
+            rahul.mundra@loannetwork.app → +917055659525<br>
+            404, 4th - Ground Floor Unit J Avenue 4059</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 Loan Network Technologies Pvt Ltd</p>
+          <p>Made in India 🇮🇳</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Dashboard (hidden initially) -->
+  <div id="dashboardPage" class="dashboard-page" style="display: none;">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo-section">
+          <img src="./attached_assets/01_1756898698736.png" alt="Kalolytics" class="company-logo">
+          <div class="loan-network">
+            <i class="fas fa-network-wired"></i>
+            <span>LOAN NETWORK</span>
+          </div>
+        </div>
+
+        <nav class="header-nav">
+          <a href="#" class="nav-link active">
+            <i class="fas fa-home"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="nav-link">
+            <i class="fas fa-file-alt"></i>
+            <span>Loans</span>
+          </a>
+          <a href="#" class="nav-link" id="calculatorNavLink">
+            <i class="fas fa-calculator"></i>
+            <span>Calculator</span>
+          </a>
+          <a href="#" class="nav-link">
+            <i class="fas fa-university"></i>
+            <span>Banks</span>
+          </a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="notification-btn" id="notificationBtn">
+            <i class="fas fa-bell"></i>
+            <span class="notification-badge">3</span>
+          </button>
+          <div class="profile-dropdown">
+            <button class="profile-btn" id="profileBtn">
+              <div class="profile-avatar">
+                <img src="https://via.placeholder.com/32x32/4FC3F7/ffffff?text=RP" alt="Profile" id="profileImage">
+              </div>
+              <span class="profile-name" id="profileName">Rahul Pandey</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="profile-menu" id="profileMenu">
+              <div class="profile-header">
+                <div class="profile-avatar large">
+                  <img src="https://via.placeholder.com/48x48/4FC3F7/ffffff?text=RP" alt="Profile">
+                </div>
+                <div class="profile-info">
+                  <div class="profile-name">Rahul Pandey</div>
+                  <div class="profile-email">rahul@loannetwork.com</div>
+                </div>
+              </div>
+              <div class="profile-menu-items">
+                <a href="#" class="profile-menu-item" id="viewProfile">
+                  <i class="fas fa-user"></i>
+                  <span>View Profile</span>
+                </a>
+                <a href="#" class="profile-menu-item">
+                  <i class="fas fa-cog"></i>
+                  <span>Settings</span>
+                </a>
+                <a href="#" class="profile-menu-item">
+                  <i class="fas fa-question-circle"></i>
+                  <span>Help & Support</span>
+                </a>
+                <hr class="menu-divider">
+                <a href="#" class="profile-menu-item" id="logoutBtn">
+                  <i class="fas fa-sign-out-alt"></i>
+                  <span>Logout</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-toggle" id="sidebarToggle">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section">
+          <div class="nav-section-title">Main</div>
+          <a href="#" class="sidebar-nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="sidebar-nav-item">
+            <i class="fas fa-file-alt"></i>
+            <span>Applications</span>
+            <span class="nav-badge">12</span>
+          </a>
+          <a href="#" class="sidebar-nav-item" id="documentsNavItem">
+            <i class="fas fa-folder"></i>
+            <span>Documents</span>
+          </a>
+        </div>
+
+        <div class="nav-section">
+          <div class="nav-section-title">Tools</div>
+          <a href="#" class="sidebar-nav-item" id="calculatorSidebarLink">
+            <i class="fas fa-calculator"></i>
+            <span>EMI Calculator</span>
+          </a>
+          <a href="#" class="sidebar-nav-item">
+            <i class="fas fa-chart-line"></i>
+            <span>Analytics</span>
+          </a>
+          <a href="#" class="sidebar-nav-item">
+            <i class="fas fa-university"></i>
+            <span>Bank Rates</span>
+          </a>
+        </div>
+
+        <div class="nav-section">
+          <div class="nav-section-title">Account</div>
+          <a href="#" class="sidebar-nav-item">
+            <i class="fas fa-wallet"></i>
+            <span>Payouts</span>
+          </a>
+          <a href="#" class="sidebar-nav-item">
+            <i class="fas fa-bell"></i>
+            <span>Notifications</span>
+            <span class="nav-badge warning">3</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Welcome Section -->
+      <section class="welcome-section">
+        <div class="welcome-header">
+          <div>
+            <h1>Welcome back, <span id="welcomeName">Rahul</span>! 👋</h1>
+            <p class="welcome-subtitle">Here's what's happening with your loan applications today.</p>
+          </div>
+          <button class="btn-primary-cta" id="quickStartBtn">
+            <i class="fas fa-plus"></i>
+            <span>Start New Loan</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Dashboard Stats -->
+      <section class="dashboard-stats">
+        <div class="stats-grid">
+          <div class="stat-card earnings-card">
+            <div class="stat-icon">
+              <i class="fas fa-rupee-sign"></i>
+            </div>
+            <div class="stat-content">
+              <div class="stat-label">Total Earnings</div>
+              <div class="stat-value">₹ 2,45,320</div>
+              <div class="stat-change positive">
+                <i class="fas fa-arrow-up"></i>
+                <span>+12.5% from last month</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon applications">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="stat-content">
+              <div class="stat-label">Active Loans</div>
+              <div class="stat-value">24</div>
+              <div class="stat-change">
+                <i class="fas fa-clock"></i>
+                <span>8 pending approval</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon pending">
+              <i class="fas fa-hourglass-half"></i>
+            </div>
+            <div class="stat-content">
+              <div class="stat-label">Pending Applications</div>
+              <div class="stat-value">12</div>
+              <div class="stat-change">
+                <i class="fas fa-calendar"></i>
+                <span>Due this week</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon payouts">
+              <i class="fas fa-credit-card"></i>
+            </div>
+            <div class="stat-content">
+              <div class="stat-label">Monthly Payouts</div>
+              <div class="stat-value">₹ 45,200</div>
+              <div class="stat-change positive">
+                <i class="fas fa-arrow-up"></i>
+                <span>Next payout in 3 days</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Apply Now Modal -->
+  <div id="applyModal" class="modal-overlay">
+    <div class="modal apply-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Apply now</h2>
+          <p>We'll reach out within 1 business day.</p>
+          <button class="close-btn" id="closeApplyModal">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <form id="applyForm" class="apply-form">
+          <div class="form-group">
+            <label>Product <span class="required">*</span></label>
+            <select id="productSelect" required>
+              <option value="">Select a product</option>
+              <option value="home-loan">Home Loan</option>
+              <option value="lap">LAP</option>
+              <option value="personal-loan">Personal Loan</option>
+              <option value="insurance">Insurance</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Name <span class="required">*</span></label>
+            <input type="text" id="applicantName" placeholder="Your name" required>
+          </div>
+
+          <div class="form-group">
+            <label>Phone <span class="required">*</span></label>
+            <div class="phone-input">
+              <select class="country-code">
+                <option value="+91">+91</option>
+              </select>
+              <input type="tel" id="phoneNumber" placeholder="10-digit mobile" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Email (optional)</label>
+            <input type="email" id="emailAddress" placeholder="you@example.com">
+          </div>
+
+          <button type="submit" class="btn-primary btn-full submit-btn">
+            <span>Submit</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal-overlay">
+    <div class="modal login-modal">
+      <div class="modal-content">
+        <div class="login-header">
+          <img src="./attached_assets/01_1756898698736.png" alt="Logo" class="login-logo">
+          <h2>Welcome Back</h2>
+          <p>Sign in to your Loan Network account</p>
+          <button class="close-btn" id="closeLoginModal">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <form class="login-form" id="loginForm">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+          </div>
+
+          <div class="form-group">
+            <label>Password</label>
+            <div class="password-input">
+              <input type="password" id="loginPassword" placeholder="Enter your password" required>
+              <button type="button" class="password-toggle" id="togglePassword">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="checkbox-label">
+              <input type="checkbox" id="rememberMe">
+              <span class="checkmark"></span>
+              Remember me
+            </label>
+            <a href="#" class="forgot-password">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full login-btn">
+            <span>Sign In</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+
+          <div class="divider">
+            <span>or</span>
+          </div>
+
+          <button type="button" class="btn-social google-btn">
+            <i class="fab fa-google"></i>
+            <span>Continue with Google</span>
+          </button>
+
+          <div class="signup-prompt">
+            <span>Don't have an account?</span>
+            <a href="#" id="showSignupFromLogin">Sign up</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signup Modal -->
+  <div id="signupModal" class="modal-overlay">
+    <div class="modal signup-modal">
+      <div class="modal-content">
+        <div class="login-header">
+          <img src="./attached_assets/01_1756898698736.png" alt="Logo" class="login-logo">
+          <h2>Create Account</h2>
+          <p>Join Loan Network today</p>
+          <button class="close-btn" id="closeSignupModal">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <form class="login-form" id="signupForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" id="signupFirstName" placeholder="First name" required>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" id="signupLastName" placeholder="Last name" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="signupEmail" placeholder="Enter your email" required>
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="signupPhone" placeholder="+91 XXXXX XXXXX" required>
+          </div>
+
+          <div class="form-group">
+            <label>Password</label>
+            <div class="password-input">
+              <input type="password" id="signupPassword" placeholder="Create a password" required>
+              <button type="button" class="password-toggle" id="toggleSignupPassword">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+          </div>
+
+          <div class="form-options">
+            <label class="checkbox-label">
+              <input type="checkbox" id="agreeTerms" required>
+              <span class="checkmark"></span>
+              I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full login-btn">
+            <span>Create Account</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+
+          <div class="divider">
+            <span>or</span>
+          </div>
+
+          <button type="button" class="btn-social google-btn">
+            <i class="fab fa-google"></i>
+            <span>Continue with Google</span>
+          </button>
+
+          <div class="signup-prompt">
+            <span>Already have an account?</span>
+            <a href="#" id="showLoginFromSignup">Sign in</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
